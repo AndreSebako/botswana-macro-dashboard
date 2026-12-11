@@ -1,12 +1,21 @@
 {
-  "updatedAt": "2026-12-10T22:10:43.037Z",
-  "count": 4,
+  "updatedAt": "2026-12-11T23:01:53.081Z",
+  "count": 5,
   "items": [
     {
       "title": "2022 Population Census",
       "summary": "2022 Population Census",
       "source": "Statistics Botswana Press",
       "href": "https://www.statsbots.org.bw/census-2022",
+      "publishedAt": null,
+      "category": "Botswana",
+      "signal": "Demographics"
+    },
+    {
+      "title": "Botswana Agricultural Census Report 2025",
+      "summary": "Botswana Agricultural Census Report 2025",
+      "source": "Statistics Botswana Press",
+      "href": "https://www.statsbots.org.bw/sites/default/files/Botswana%20Agricultural%20Census%20Report%202025.pdf",
       "publishedAt": null,
       "category": "Botswana",
       "signal": "Demographics"
