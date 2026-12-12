@@ -28,11 +28,11 @@
     "title": "BWP / USD",
     "source": "Twelve Data",
     "unit": "",
-    "latest_date": "2026-12-10",
-    "latest_value": 14.27086,
-    "previous_date": "2026-12-09",
-    "previous_value": 14.30223,
-    "delta": -0.03136999999999901,
+    "latest_date": "2026-12-11",
+    "latest_value": 14.29298,
+    "previous_date": "2026-12-10",
+    "previous_value": 14.27086,
+    "delta": 0.02211999999999925,
     "tone": "neutral"
   },
   "gdp": {
@@ -107,5 +107,5 @@
     "delta": -0.30000000000000027,
     "tone": "neutral"
   },
-  "last_updated": "2026-12-11T09:05:50.228352"
+  "last_updated": "2026-12-12T09:20:53.079534"
 }
