@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:15:22.830Z",
+  "updatedAt": "2026-12-19T11:41:19.371Z",
   "count": 5,
   "items": [
     {
@@ -21,6 +21,15 @@
       "signal": "Mining"
     },
     {
+      "title": "Index of the Physical Volume of Mining Production Third Quarter 2026",
+      "summary": "Index of the Physical Volume of Mining Production Third Quarter 2026",
+      "source": "Statistics Botswana Press",
+      "href": "https://www.statsbots.org.bw/sites/default/files/Index%20of%20the%20Physical%20Volume%20of%20Mining%20Production%20%20Third%20Quarter%202026.pdf",
+      "publishedAt": null,
+      "category": "Botswana",
+      "signal": "Mining"
+    },
+    {
       "title": "International Merchandise Trade Statistics Monthly Digest- October 2026",
       "summary": "International Merchandise Trade Statistics Monthly Digest- October 2026",
       "source": "Statistics Botswana Press",
@@ -34,15 +43,6 @@
       "summary": "Botswana Maternal Mortality Report 2024",
       "source": "Statistics Botswana Press",
       "href": "https://www.statsbots.org.bw/sites/default/files/Botswana%20Maternal%20Mortality%20Report%202024.pdf",
-      "publishedAt": null,
-      "category": "Botswana",
-      "signal": "Macro"
-    },
-    {
-      "title": "Index of Water Production Statistics Third Quarter 2026 Stats Brief",
-      "summary": "Index of Water Production Statistics Third Quarter 2026 Stats Brief",
-      "source": "Statistics Botswana Press",
-      "href": "https://www.statsbots.org.bw/sites/default/files/Index%20of%20Water%20Production%20Statistics%20Third%20Quarter%202026%20Stats%20Brief.pdf",
       "publishedAt": null,
       "category": "Botswana",
       "signal": "Macro"
