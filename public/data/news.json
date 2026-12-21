@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:49:14.375Z",
-  "count": 5,
+  "updatedAt": "2026-12-21T14:38:02.574Z",
+  "count": 4,
   "items": [
     {
       "title": "2022 Population Census",
@@ -37,15 +37,6 @@
       "publishedAt": null,
       "category": "Botswana",
       "signal": "Trade"
-    },
-    {
-      "title": "Botswana Maternal Mortality Report 2024",
-      "summary": "Botswana Maternal Mortality Report 2024",
-      "source": "Statistics Botswana Press",
-      "href": "https://www.statsbots.org.bw/sites/default/files/Botswana%20Maternal%20Mortality%20Report%202024.pdf",
-      "publishedAt": null,
-      "category": "Botswana",
-      "signal": "Macro"
     }
   ]
 }
